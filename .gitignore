@@ -1,0 +1,70 @@
+# Dart and Flutter generated files
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+build/
+coverage/
+**/doc/api/
+**/ios/Flutter/.last_build_id
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# Android generated and local files
+android/.gradle/
+android/local.properties
+local.properties
+android/app/debug/
+android/app/profile/
+android/app/release/
+
+# Release and signing files
+*.apk
+*.aab
+key.properties
+*.jks
+*.keystore
+
+# Windows and Visual Studio generated files
+windows/flutter/ephemeral/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+x64/
+x86/
+*.[Cc]ache
+!*.[Cc]ache/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+*.class
+*.pyc
+*.swp
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# Project-specific temporary artifacts and exports
+.artifacts/
+exports/
+temp_exports/
+
+# Symbolication and Obfuscation related
+app.*.symbols
+app.*.map.json
